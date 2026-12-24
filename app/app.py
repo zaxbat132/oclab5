@@ -9,7 +9,7 @@ from pathlib import Path
 from flask import Flask, jsonify, redirect, render_template_string, request, url_for
 from waitress import serve
 
-APP_VERSION = "1.0"
+APP_VERSION = "2.0"
 APP_NAME = os.getenv("APP_NAME", "My Notes")
 DATA_DIR = Path(os.getenv("DATA_DIR", "/app/data"))
 DB_PATH = DATA_DIR / "notes.db"
