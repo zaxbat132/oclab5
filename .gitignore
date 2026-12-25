@@ -1,0 +1,42 @@
+# Базы и временные файлы SQLite
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+data/
+
+# Настройки и ключи
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+*.ppk
+*.key
+*.pub
+id_rsa*
+id_ed25519*
+id_ecdsa*
+id_dsa*
+.ssh/
+authorized_keys
+known_hosts*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.lab5/
+oclab5-results.zip
